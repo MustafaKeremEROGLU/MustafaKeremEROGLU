@@ -1,6 +1,6 @@
 <h1 align="center">Hey, I'm Mustafa 🚀</h1>
 <p align="center">
-  <i>[İstisna bir sonuç bekliyorsanız Müstesna koşullarda çalışmak zorundasınız"]</i>
+  <i>İstisna bir sonuç bekliyorsanız Müstesna koşullarda çalışmak zorundasınız</i>
 </p>
 
 <p align="center">
@@ -17,7 +17,6 @@
 ### ⚡ Quick Overview
 * 🚀 **Building:** Teknofest Rov
 * 🧠 **Learning:** C#
-* ⚡ **Fun Fact:** İhaları severim
 
 ### 🛠️ Languages & Frameworks
 <p align="left">
